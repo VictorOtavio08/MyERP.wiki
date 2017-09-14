@@ -1,0 +1,1 @@
+Essa tela irá trazer os dados recebidos do Serasa, irá trazer o nome do cliente, CPF para pessoas físicas e CNPJ para pessoas jurídicas, também irá trazer data de nascimento, score atual do cliente, se o cliente esteve seprocado SIM ou NÃO e também as ultimas compras do cliente.
